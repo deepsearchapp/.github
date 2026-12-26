@@ -4,15 +4,15 @@ Open-source developer tools, MCP servers, and Agent Skills for public-source ent
 
 ## Open-source projects
 
-| Project | What you can do |
-| --- | --- |
-| [Sherlock for Agents](https://github.com/deepsearchapp/sherlock-for-agents) | Check whether a website appears in a company’s public record or only in its parent’s. |
-| [Agent Footprint](https://github.com/deepsearchapp/agent-footprint) | Find exposed contact details and links between your own public profiles. |
-| [Search Arena](https://github.com/deepsearchapp/search-arena) | Compare how different search engines rank the sources your agent needs. |
-| [Who Said That?](https://github.com/deepsearchapp/who-said-that) | Trace a quote back to the original and see which words changed along the way. |
-| [Git for Facts](https://github.com/deepsearchapp/git-for-facts) | Save answers in `facts.lock` and see when a source changes a price, date or other fact. |
-| [Agent Detective](https://github.com/deepsearchapp/agent-detective) | Test how well your agent solves research cases and backs up its answers with evidence. |
-| [open-lookup](https://github.com/deepsearchapp/open-lookup) | Look up companies, domains, vehicles and more from the CLI or a local MCP server without an API key. |
+| Project | What you can do | Latest release |
+| --- | --- | --- |
+| [Sherlock for Agents](https://github.com/deepsearchapp/sherlock-for-agents) | Check whether a website appears in a company’s public record or only in its parent’s. | [v1.0.0](https://github.com/deepsearchapp/sherlock-for-agents/releases/tag/v1.0.0) |
+| [Agent Footprint](https://github.com/deepsearchapp/agent-footprint) | Find exposed contact details and links between your own public profiles. | [v1.0.0](https://github.com/deepsearchapp/agent-footprint/releases/tag/v1.0.0) |
+| [Search Arena](https://github.com/deepsearchapp/search-arena) | Compare how different search engines rank the sources your agent needs. | [v1.0.0](https://github.com/deepsearchapp/search-arena/releases/tag/v1.0.0) |
+| [Who Said That?](https://github.com/deepsearchapp/who-said-that) | Trace a quote back to the original and see which words changed along the way. | [v1.0.0](https://github.com/deepsearchapp/who-said-that/releases/tag/v1.0.0) |
+| [Git for Facts](https://github.com/deepsearchapp/git-for-facts) | Save answers in `facts.lock` and see when a source changes a price, date or other fact. | [v1.0.0](https://github.com/deepsearchapp/git-for-facts/releases/tag/v1.0.0) |
+| [Agent Detective](https://github.com/deepsearchapp/agent-detective) | Test how well your agent solves research cases and backs up its answers with evidence. | [v1.7.0](https://github.com/deepsearchapp/agent-detective/releases/tag/v1.7.0) |
+| [open-lookup](https://github.com/deepsearchapp/open-lookup) | Look up companies, domains, vehicles and more from the CLI or a local MCP server without an API key. | [v0.1.0](https://github.com/deepsearchapp/open-lookup/releases/tag/v0.1.0) |
 
 ## DeepSearch Platform & Agent Surfaces
 
