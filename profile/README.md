@@ -2,9 +2,17 @@
 
 Open-source developer tools, MCP servers, and Agent Skills for public-source entity research — with source receipts attached and identities kept apart.
 
-## Featured Open-Source
+## Open-source projects
 
-- **[`open-lookup`](https://github.com/deepsearchapp/open-lookup)** — Zero-API-key public entity lookup CLI, local stdio MCP server, TypeScript library, and Agent Skills for AI agents. Queries SEC EDGAR, GLEIF LEI, RDAP/DNS, Certificate Transparency, NHTSA VIN/recalls, 9 keyless handle APIs, OpenStreetMap/US Census place metadata, and local EXIF/PNG/C2PA photo provenance with verifiable evidence receipts.
+| Project | What you can do |
+| --- | --- |
+| [Sherlock for Agents](https://github.com/deepsearchapp/sherlock-for-agents) | Check whether a website appears in a company’s public record or only in its parent’s. |
+| [Agent Footprint](https://github.com/deepsearchapp/agent-footprint) | Find exposed contact details and links between your own public profiles. |
+| [Search Arena](https://github.com/deepsearchapp/search-arena) | Compare how different search engines rank the sources your agent needs. |
+| [Who Said That?](https://github.com/deepsearchapp/who-said-that) | Trace a quote back to the original and see which words changed along the way. |
+| [Git for Facts](https://github.com/deepsearchapp/git-for-facts) | Save answers in `facts.lock` and see when a source changes a price, date or other fact. |
+| [Agent Detective](https://github.com/deepsearchapp/agent-detective) | Test how well your agent solves research cases and backs up its answers with evidence. |
+| [open-lookup](https://github.com/deepsearchapp/open-lookup) | Look up companies, domains, vehicles and more from the CLI or a local MCP server without an API key. |
 
 ## DeepSearch Platform & Agent Surfaces
 
