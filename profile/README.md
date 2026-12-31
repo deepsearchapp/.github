@@ -6,6 +6,7 @@ Open-source developer tools, MCP servers, and Agent Skills for public-source ent
 
 | Project | What you can do | Latest release |
 | --- | --- | --- |
+| [Research Replay](https://github.com/deepsearchapp/research-replay) | Replay a calculation offline and see which source files changed the answer. | [v1.0.0](https://github.com/deepsearchapp/research-replay/releases/tag/v1.0.0) |
 | [Company Autopsy](https://github.com/deepsearchapp/company-autopsy) | Compare SEC report and filing dates to find filings that crossed your cutoff. | [v1.0.0](https://github.com/deepsearchapp/company-autopsy/releases/tag/v1.0.0) |
 | [Source DNA](https://github.com/deepsearchapp/source-dna) | Find shared passages across articles and check for circular credits. | [v1.0.0](https://github.com/deepsearchapp/source-dna/releases/tag/v1.0.0) |
 | [Reverse Image CLI](https://github.com/deepsearchapp/reverse-image-cli) | Find where a crop fits in local images or Wikimedia Commons landmark photos. | [v1.0.0](https://github.com/deepsearchapp/reverse-image-cli/releases/tag/v1.0.0) |
