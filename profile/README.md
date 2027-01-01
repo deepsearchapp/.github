@@ -6,6 +6,7 @@ Open-source developer tools, MCP servers, and Agent Skills for public-source ent
 
 | Project | What you can do | Latest release |
 | --- | --- | --- |
+| [open-lookup](https://github.com/deepsearchapp/open-lookup) | Look up companies, domains, vehicles and more from the CLI or a local MCP server without an API key. | [v0.3.0](https://github.com/deepsearchapp/open-lookup/releases/tag/v0.3.0) |
 | [Agent Detective](https://github.com/deepsearchapp/agent-detective) | Test how well your agent solves research cases and backs up its answers with evidence. | [v1.7.4](https://github.com/deepsearchapp/agent-detective/releases/tag/v1.7.4) |
 | [Agent Footprint](https://github.com/deepsearchapp/agent-footprint) | Find exposed contact details and links between your own public profiles. | [v1.1.3](https://github.com/deepsearchapp/agent-footprint/releases/tag/v1.1.3) |
 | [Sherlock for Agents](https://github.com/deepsearchapp/sherlock-for-agents) | Check whether a website appears in a company’s public record or only in its parent’s. | [v1.2.0](https://github.com/deepsearchapp/sherlock-for-agents/releases/tag/v1.2.0) |
@@ -14,7 +15,6 @@ Open-source developer tools, MCP servers, and Agent Skills for public-source ent
 | [Internet Time Machine](https://github.com/deepsearchapp/internet-time-machine) | Find a Wayback capture by a deadline or compare dated Wikipedia revisions and saved text. | [v1.1.3](https://github.com/deepsearchapp/internet-time-machine/releases/tag/v1.1.3) |
 | [Company Autopsy](https://github.com/deepsearchapp/company-autopsy) | Compare SEC report and filing dates to find filings that crossed your cutoff. | [v1.1.3](https://github.com/deepsearchapp/company-autopsy/releases/tag/v1.1.3) |
 | [Reverse Image CLI](https://github.com/deepsearchapp/reverse-image-cli) | Find where a crop fits in local images or Wikimedia Commons landmark photos. | [v1.1.1](https://github.com/deepsearchapp/reverse-image-cli/releases/tag/v1.1.1) |
-| [open-lookup](https://github.com/deepsearchapp/open-lookup) | Look up companies, domains, vehicles and more from the CLI or a local MCP server without an API key. | [v0.2.3](https://github.com/deepsearchapp/open-lookup/releases/tag/v0.2.3) |
 | [Who Said That?](https://github.com/deepsearchapp/who-said-that) | Trace a quote back to the original and see which words changed along the way. | [v1.1.3](https://github.com/deepsearchapp/who-said-that/releases/tag/v1.1.3) |
 | [Git for Facts](https://github.com/deepsearchapp/git-for-facts) | Save answers in `facts.lock` and see when a source changes a price, date or other fact. | [v1.1.1](https://github.com/deepsearchapp/git-for-facts/releases/tag/v1.1.1) |
 | [Research Replay](https://github.com/deepsearchapp/research-replay) | Replay a calculation offline and see which source files changed the answer. | [v1.1.1](https://github.com/deepsearchapp/research-replay/releases/tag/v1.1.1) |
