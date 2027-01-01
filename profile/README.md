@@ -6,8 +6,8 @@ Open-source developer tools, MCP servers, and Agent Skills for public-source ent
 
 | Project | What you can do | Latest release |
 | --- | --- | --- |
+| [open-lookup](https://github.com/deepsearchapp/open-lookup) | Look up companies, domains, vehicles and more from the CLI or a local MCP server without an API key. | [v0.2.2](https://github.com/deepsearchapp/open-lookup/releases/tag/v0.2.2) |
 | [Research Replay](https://github.com/deepsearchapp/research-replay) | Replay a calculation offline and see which source files changed the answer. | [v1.1.1](https://github.com/deepsearchapp/research-replay/releases/tag/v1.1.1) |
-| [open-lookup](https://github.com/deepsearchapp/open-lookup) | Look up companies, domains, vehicles and more from the CLI or a local MCP server without an API key. | [v0.2.1](https://github.com/deepsearchapp/open-lookup/releases/tag/v0.2.1) |
 | [Agent Watch](https://github.com/deepsearchapp/agent-watch) | Watch cited JSON values and see which claims need review when they change. | [v1.1.1](https://github.com/deepsearchapp/agent-watch/releases/tag/v1.1.1) |
 | [Company Autopsy](https://github.com/deepsearchapp/company-autopsy) | Compare SEC report and filing dates to find filings that crossed your cutoff. | [v1.1.1](https://github.com/deepsearchapp/company-autopsy/releases/tag/v1.1.1) |
 | [Internet Time Machine](https://github.com/deepsearchapp/internet-time-machine) | Find a Wayback capture by a deadline or compare dated Wikipedia revisions and saved text. | [v1.1.1](https://github.com/deepsearchapp/internet-time-machine/releases/tag/v1.1.1) |
