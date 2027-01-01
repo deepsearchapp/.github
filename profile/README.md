@@ -6,7 +6,7 @@ Open-source developer tools, MCP servers, and Agent Skills for public-source ent
 
 | Project | What you can do | Latest release |
 | --- | --- | --- |
-| [open-lookup](https://github.com/deepsearchapp/open-lookup) | Look up companies, domains, vehicles and more from the CLI or a local MCP server without an API key. | [v0.3.1](https://github.com/deepsearchapp/open-lookup/releases/tag/v0.3.1) |
+| [open-lookup](https://github.com/deepsearchapp/open-lookup) | Look up companies, domains, vehicles and more from the CLI or a local MCP server without an API key. | [v0.3.2](https://github.com/deepsearchapp/open-lookup/releases/tag/v0.3.2) |
 | [Git for Facts](https://github.com/deepsearchapp/git-for-facts) | Save answers in `facts.lock` and see when a source changes a price, date or other fact. | [v1.2.0](https://github.com/deepsearchapp/git-for-facts/releases/tag/v1.2.0) |
 | [Source DNA](https://github.com/deepsearchapp/source-dna) | Find shared passages across articles and check for circular credits. | [v1.2.0](https://github.com/deepsearchapp/source-dna/releases/tag/v1.2.0) |
 | [Company Autopsy](https://github.com/deepsearchapp/company-autopsy) | Compare SEC report and filing dates to find filings that crossed your cutoff. | [v1.2.0](https://github.com/deepsearchapp/company-autopsy/releases/tag/v1.2.0) |
