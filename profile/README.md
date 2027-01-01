@@ -6,6 +6,7 @@ Open-source developer tools, MCP servers, and Agent Skills for public-source ent
 
 | Project | What you can do | Latest release |
 | --- | --- | --- |
+| [Research Replay](https://github.com/deepsearchapp/research-replay) | Replay a calculation offline and see which source files changed the answer. | [v1.2.0](https://github.com/deepsearchapp/research-replay/releases/tag/v1.2.0) |
 | [Who Said That?](https://github.com/deepsearchapp/who-said-that) | Trace a quote back to the original and see which words changed along the way. | [v1.2.0](https://github.com/deepsearchapp/who-said-that/releases/tag/v1.2.0) |
 | [open-lookup](https://github.com/deepsearchapp/open-lookup) | Look up companies, domains, vehicles and more from the CLI or a local MCP server without an API key. | [v0.3.0](https://github.com/deepsearchapp/open-lookup/releases/tag/v0.3.0) |
 | [Agent Detective](https://github.com/deepsearchapp/agent-detective) | Test how well your agent solves research cases and backs up its answers with evidence. | [v1.7.4](https://github.com/deepsearchapp/agent-detective/releases/tag/v1.7.4) |
@@ -17,7 +18,6 @@ Open-source developer tools, MCP servers, and Agent Skills for public-source ent
 | [Company Autopsy](https://github.com/deepsearchapp/company-autopsy) | Compare SEC report and filing dates to find filings that crossed your cutoff. | [v1.1.3](https://github.com/deepsearchapp/company-autopsy/releases/tag/v1.1.3) |
 | [Reverse Image CLI](https://github.com/deepsearchapp/reverse-image-cli) | Find where a crop fits in local images or Wikimedia Commons landmark photos. | [v1.1.1](https://github.com/deepsearchapp/reverse-image-cli/releases/tag/v1.1.1) |
 | [Git for Facts](https://github.com/deepsearchapp/git-for-facts) | Save answers in `facts.lock` and see when a source changes a price, date or other fact. | [v1.1.1](https://github.com/deepsearchapp/git-for-facts/releases/tag/v1.1.1) |
-| [Research Replay](https://github.com/deepsearchapp/research-replay) | Replay a calculation offline and see which source files changed the answer. | [v1.1.1](https://github.com/deepsearchapp/research-replay/releases/tag/v1.1.1) |
 | [Source DNA](https://github.com/deepsearchapp/source-dna) | Find shared passages across articles and check for circular credits. | [v1.1.1](https://github.com/deepsearchapp/source-dna/releases/tag/v1.1.1) |
 
 ## DeepSearch Platform & Agent Surfaces
