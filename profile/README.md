@@ -6,8 +6,8 @@ Open-source developer tools, MCP servers, and Agent Skills for public-source ent
 
 | Project | What you can do | Latest release |
 | --- | --- | --- |
+| [Same Name, Different Person](https://github.com/deepsearchapp/same-name-different-person) | Compare same-name records offline and check the lines an agent cites for each match or difference. | [v1.1.0](https://github.com/deepsearchapp/same-name-different-person/releases/tag/v1.1.0) |
 | [Who Said That?](https://github.com/deepsearchapp/who-said-that) | Trace a quote back to the original and see which words changed along the way. | [v1.4.0](https://github.com/deepsearchapp/who-said-that/releases/tag/v1.4.0) |
-| [Same Name, Different Person](https://github.com/deepsearchapp/same-name-different-person) | Compare same-name records offline and check the lines an agent cites for each match or difference. | [v1.0.0](https://github.com/deepsearchapp/same-name-different-person/releases/tag/v1.0.0) |
 | [Source DNA](https://github.com/deepsearchapp/source-dna) | Find shared passages across articles and check for circular credits. | [v1.4.0](https://github.com/deepsearchapp/source-dna/releases/tag/v1.4.0) |
 | [Research Replay](https://github.com/deepsearchapp/research-replay) | Replay a calculation offline and see which source files changed the answer. | [v1.3.0](https://github.com/deepsearchapp/research-replay/releases/tag/v1.3.0) |
 | [Reverse Image CLI](https://github.com/deepsearchapp/reverse-image-cli) | Find where a crop fits in local images or Wikimedia Commons landmark photos. | [v1.3.0](https://github.com/deepsearchapp/reverse-image-cli/releases/tag/v1.3.0) |
