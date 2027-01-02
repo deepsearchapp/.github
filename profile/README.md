@@ -6,8 +6,8 @@ Open-source developer tools, MCP servers, and Agent Skills for public-source ent
 
 | Project | What you can do | Latest release |
 | --- | --- | --- |
+| [Source DNA](https://github.com/deepsearchapp/source-dna) | Find shared passages across articles and check for circular credits. | [v1.4.0](https://github.com/deepsearchapp/source-dna/releases/tag/v1.4.0) |
 | [Research Replay](https://github.com/deepsearchapp/research-replay) | Replay a calculation offline and see which source files changed the answer. | [v1.3.0](https://github.com/deepsearchapp/research-replay/releases/tag/v1.3.0) |
-| [Source DNA](https://github.com/deepsearchapp/source-dna) | Find shared passages across articles and check for circular credits. | [v1.3.0](https://github.com/deepsearchapp/source-dna/releases/tag/v1.3.0) |
 | [Reverse Image CLI](https://github.com/deepsearchapp/reverse-image-cli) | Find where a crop fits in local images or Wikimedia Commons landmark photos. | [v1.3.0](https://github.com/deepsearchapp/reverse-image-cli/releases/tag/v1.3.0) |
 | [Sherlock for Agents](https://github.com/deepsearchapp/sherlock-for-agents) | Check whether a website appears in a company’s public record or only in its parent’s. | [v1.3.0](https://github.com/deepsearchapp/sherlock-for-agents/releases/tag/v1.3.0) |
 | [Company Autopsy](https://github.com/deepsearchapp/company-autopsy) | Compare SEC report and filing dates to find filings that crossed your cutoff. | [v1.3.0](https://github.com/deepsearchapp/company-autopsy/releases/tag/v1.3.0) |
